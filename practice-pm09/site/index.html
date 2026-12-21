@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Остекление балконов и лоджий в Тюмени под ключ — Эра Пласт</title>
+<meta name="description" content="Остекление балконов и лоджий в Тюмени под ключ. Холодное от 3 330 ₽/м², тёплое ПВХ от 3 690 ₽/м². Профили VEKA. Бесплатный замер. Скидка 25%.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;line-height:1.5;color:#222}
+header{background:#fff;border-bottom:1px solid #ddd;padding:15px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 15px}
+h1{font-size:28px;margin:30px 0 15px}
+h2{font-size:22px;margin:25px 0 10px}
+h3{font-size:18px;margin:15px 0 5px}
+.hero{background:#f5f9ff;padding:40px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin:20px 0}
+.card{border:1px solid #ddd;padding:15px;border-radius:6px}
+.price{color:#358BD8;font-weight:700}
+form{display:grid;gap:10px;max-width:400px;margin:20px 0}
+input,select,textarea{padding:10px;border:1px solid #ccc;border-radius:4px;font-size:14px}
+button{background:#358BD8;color:#fff;border:0;padding:12px;border-radius:4px;font-size:16px;cursor:pointer}
+footer{background:#222;color:#fff;padding:20px;margin-top:40px}
+@media(max-width:600px){h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><b>Эра Пласт</b> — окна и балконы в Тюмени</div></header>
+<section class="hero"><div class="wrap">
+<h1>Остекление балконов и лоджий в Тюмени под ключ</h1>
+<p>Холодное остекление от 3 330 ₽/м². Тёплое ПВХ от 3 690 ₽/м². Профили VEKA. Бесплатный замер.</p>
+</div></section>
+<main class="wrap">
+<h2>Услуги и цены</h2>
+<div class="grid">
+<div class="card"><h3>Холодное остекление</h3><p class="price">от 3 330 ₽/м²</p></div>
+<div class="card"><h3>Тёплое остекление ПВХ</h3><p class="price">от 3 690 ₽/м²</p></div>
+<div class="card"><h3>Отделка балконов</h3><p class="price">от 8 000 ₽/м²</p></div>
+</div>
+<h2>Оставить заявку</h2>
+<form method="POST" action="/submit.php">
+<input type="text" name="name" placeholder="Имя" required>
+<input type="tel" name="phone" placeholder="Телефон" required>
+<select name="service_id">
+<option value="1">Холодное остекление</option>
+<option value="2">Тёплое остекление ПВХ</option>
+<option value="3">Отделка балкона</option>
+</select>
+<textarea name="message" placeholder="Комментарий"></textarea>
+<button type="submit">Отправить</button>
+</form>
+</main>
+<footer><div class="wrap">Тюмень, ул. Тополиная, д.6. Тел.: +7 (3452) 200-200</div></footer>
+</body>
+</html>
